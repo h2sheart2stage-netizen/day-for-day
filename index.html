@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Day for Day: a client schedule that moves when feedback is late</title>
+<meta name="description" content="A free timeline for agencies, studios and freelancers. When client feedback comes back two days late, the launch date moves two days. See it, share it, and send a kind reminder.">
+<link rel="canonical" href="https://h2sheart2stage-netizen.github.io/day-for-day/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Day for Day">
+<meta property="og:description" content="When feedback is two days late, the launch moves two days. Show it, kindly.">
+<meta property="og:url" content="https://h2sheart2stage-netizen.github.io/day-for-day/">
+<meta property="og:image" content="https://h2sheart2stage-netizen.github.io/day-for-day/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e2f451">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/courtside.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/app.css?c9c49669">
+</head>
+<body>
+<a class="nhay" href="#steps">Skip to the steps</a>
+<header class="dau">
+<a class="hieu" href="./" aria-label="Day for Day, home"><svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><path fill="#2a62e8" d="M0 9a9 9 0 0 1 9-9h16a9 9 0 0 1 9 9v8H0z"/><path fill="#1c8a55" d="M0 17h34v8a9 9 0 0 1-9 9H9a9 9 0 0 1-9-9z"/><path fill="#fff" d="M0 15.8h34v2.4H0z"/><circle cx="21" cy="17" r="7.6" fill="#e2f451"/></svg><span>Day for Day</span></a>
+<p class="mau" id="mau" hidden>A client schedule that moves day for day when feedback is late. This one is a sample. <button class="chu" data-lam="moi">Start your own</button></p>
+<p class="mau" id="rieng" hidden><a class="chu" id="oTab" target="_blank" rel="noopener">Open this project in its own tab</a> to keep it.</p>
+<div class="nut-dau">
+<button class="chu" id="nutDuAn" data-lam="duan"></button>
+<button class="vien" data-lam="moi" id="nutMoi">New project</button>
+<button class="muc" data-lam="chiase">Share with client</button>
+</div>
+</header>
+<main id="chinh">
+<section class="bang" aria-live="polite" aria-atomic="true">
+<div class="lon"><p class="dan" id="dan"></p><h1 class="ngay" id="ngay"></h1></div>
+<div class="giai" id="giai"></div>
+</section>
+<section class="khung-san" id="san" aria-label="Timeline"></section>
+<section class="hang" id="hang" aria-label="What happened"></section>
+<div class="hai">
+<section class="cot-buoc" id="steps">
+<h2>Steps</h2>
+<ol class="buoc" id="buoc"></ol>
+<div class="them"><button class="chu" data-lam="themUs">Add a step for us</button><button class="chu" data-lam="themThem">Add a step for the client</button></div>
+</section>
+<section class="cot-thu" id="thu"></section>
+</div>
+<section class="dieu" id="dieu"></section>
+<div class="gioi" id="gioi">
+<section class="ben-khach">
+<div class="noi">
+<h2>Your client gets a link, not a login.</h2>
+<p>It opens on their phone and says whose turn it is, what you need and by when, and what one more late day does to the launch. They can’t change anything, and there is nothing to install.</p>
+<a class="vien" id="xemKhach" href="./" target="_blank" rel="noopener">Open the client page</a>
+</div>
+<div class="dt" aria-hidden="true"><iframe id="dt" title="The client page" tabindex="-1" inert></iframe></div>
+</section>
+<section class="ba-thu">
+<h2>The message you keep putting off is already written.</h2>
+<div class="ba">
+<div><h3>When they are late</h3><div class="giay"><p>We are still waiting on Round&nbsp;1 feedback, due Wednesday, January&nbsp;20. Everything after it has moved with it.</p><p>Launch is now Wednesday, February&nbsp;3, two working days later than first planned. If it lands today, that date holds.</p><p>Is anything holding it up that we can help with?</p></div></div>
+<div><h3>When you are late</h3><div class="giay"><p>We owed you Round&nbsp;1 changes on Monday, January&nbsp;25 and we are not there yet. That is on us.</p><p>We are finishing it now. If it goes out today, launch is Tuesday, February&nbsp;2, one working day later than first planned.</p></div></div>
+<div><h3>When they ask for one more round</h3><div class="giay"><p>Happy to do another round. It would be round three, and our quote covers two.</p><p>It adds $400 and four working days, so launch becomes Tuesday, February&nbsp;9.</p><p>Shall we go ahead?</p></div></div>
+</div>
+</section>
+<section class="gia">
+<h2><span>Free for one project.</span> <span>$19 for the whole studio.</span></h2>
+<div class="hai-gia">
+<div><h3>Free</h3><p>One project at a time, with everything on this page: client links, messages, PDF, pictures and calendar dates.</p><button class="muc" data-lam="moi">Start a project</button></div>
+<div><h3>Studio license</h3><p>All your projects on one board, so you see who has the ball. Your own colors on the court, client pages without our name, and every date in a spreadsheet. You pay once.</p><a class="vien" data-mua href="https://saigonsidewalk.gumroad.com/l/day-for-day">Get the studio license</a></div>
+</div>
+</section>
+<section class="hoi">
+<h2>Good to know</h2>
+<dl>
+<div><dt>What does day for day mean?</dt><dd>It is a line in many agency contracts: for every working day a review comes back late, the delivery date moves one working day. This page does that math where both sides can see it.</dd></div>
+<div><dt>Do weekends count?</dt><dd>No. Dates count working days. You can change the working week, add days off, or set a date that cannot move and see how many days you have to spare.</dd></div>
+<div><dt>Where does my plan live?</dt><dd>In your browser. A client link carries the plan inside the link itself, so nothing is uploaded and nobody needs an account.</dd></div>
+<div><dt>What if I change computers?</dt><dd>Open Share, copy the editing link, and open it on the other one.</dd></div>
+</dl>
+</section>
+</div>
+</main>
+<footer class="chan" id="chan"></footer>
+<div class="bao" id="bao" role="status" aria-live="polite"></div>
+<dialog class="hop" id="hop"></dialog>
+<noscript><p class="khongjs">Day for Day works out dates in your browser, so it needs JavaScript. Nothing you type is sent anywhere.</p></noscript>
+<script type="module" src="assets/app.js?c9c49669"></script>
+</body>
+</html>
